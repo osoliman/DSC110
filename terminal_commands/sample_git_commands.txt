@@ -1,0 +1,5 @@
+git clone makes you clone the repo
+git add .
+git status
+git commit -m "my commit message"
+git push
